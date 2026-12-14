@@ -1,6 +1,6 @@
 # Airline vacancies analysis — Sr BA / Product Manager (FFP focus)
 
-Scan: **2026-12-09** (Asia/Qyzylorda)  
+Scan: **2026-12-09** · Refresh: **2026-12-14** (Asia/Qyzylorda)  
 Your edge: **FFP / Grafty + Amadeus + multi-system BA** (messaging, CX, APIs, CDP) at Air Astana  
 Question: Product Manager **or** Sr Business Analyst at other airlines?
 
@@ -132,3 +132,39 @@ Gulf airlines (Etihad/Qatar/Emirates) rarely post remote Sr BA/PM publicly; many
 | Gulf airline on-site | typically tax-advantaged packages (total comp > base) | competitive for loyalty PO |
 
 Your freelance side-gig rate (**$55/hr**) is separate; airline FT offers are monthly packages, not hourly side work.
+
+---
+
+## Refresh — 2026-12-14 (additional options)
+
+### New loyalty / airline fits
+| # | Role | Where | Why it fits | Caveat |
+|---|---|---|---|---|
+| A | **Comarch — Business System Analyst (Loyalty)** | Kraków hybrid (2 remote / 3 office after onboarding); **afternoon shifts for Americas clients** | Loyalty platforms, REST/OpenAPI, user stories, workshops — vendor path (Etihad Guest uses Comarch LMS) | Needs PL presence; not remote from Almaty. Pay band ~**PLN 8.5–12.5k/mo** |
+| B | **IAG GBS — Loyalty Program Analyst** | Kraków on-site | Configure Global Loyalty Platform / Avios rules; BA→config; travel UK/IE/ES/PL | More config/ops than Sr BA; entry–mid |
+| C | **Amadeus — Senior Product Analyst (Loyalty Solutions)** | Manila on-site | Airline loyalty functional analysis, specs, ICDs, UAT, Postman, customer airline backlog | Relocation PH; some listings paused/reposted |
+| D | **Etihad — Product Officer (Guest LMS)** | Abu Dhabi | LMS roadmap support, user stories, UAT, partner onboarding, business rules config — closest “running FFP” PM-lite | On-site Gulf; confirm still open on careers.etihad.com |
+| E | **Etihad — Product Manager (Guest / digital)** | Abu Dhabi | Web/mobile + loyalty | Needs **7 yrs** + **3+ yrs titled PM** — stretch |
+| F | **Qatar Airways — Lead Digital Product Manager – Loyalty** | Doha | Senior loyalty digital PM | Lead PM level — stretch unless you sell deep FFP ownership |
+| G | **Air Canada — Product Owner, Digital Loyalty / Elite Status** | Toronto / Montreal | Aeroplan PO; BA→PO bridge; Amadeus Altea asset | Needs Canadian work authorization |
+
+### Still useful from prior scan
+- Hirify **Airline Loyalty Process BA** (KZ on-site, €2.5–6k)  
+- Iris Star **Airline Loyalty BA** (Qatar)  
+- Travel-tech **PO Madrid/London** (~€75k / £90k)  
+- Coforge / Amadeus Sr BA India (skill match, location weak)
+
+### Non-airline (if staying at Air Astana + evenings)
+| Role | Notes |
+|---|---|
+| **Viseven — BA freelance** (≤20 hrs/week) | Lever apply still live: https://jobs.lever.co/viseven/b84a893e-5f3e-4580-ba3c-9000139c4ecf/apply — best remaining side-gig fit |
+| **Viseven — BA (Pharma/MarTech) FT** | Skip unless you want pharma FT |
+| **PMO Partners TBA** | Remote contract / Postman+API — often **US-hours / US-person** preference; treat as long shot |
+
+### What would unlock a sharper shortlist
+Reply with any of:
+1. **Stay Air Astana** (side income only) vs **open to leave** for FT loyalty role  
+2. **Relocation OK?** — Gulf / Poland / Canada / India / PH / none  
+3. **Languages** beyond English (RU/KK/PL/ES help Comarch/IAG/LatAm)  
+4. **FFP depth one-liner** — Grafty admin? earn/burn rules? partner config? member servicing?  
+5. **FT salary floor** (monthly net or package) and whether Gulf tax-free package is interesting
